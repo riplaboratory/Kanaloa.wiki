@@ -1,0 +1,1 @@
+What does the footer look like for a page? It looks like this. 
