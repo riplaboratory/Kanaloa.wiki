@@ -1,0 +1,1 @@
+Welcome to the Kanaloa wiki! This is a test of the Wiki feature to see if this is a good tool to use for documentation purposes. 
