@@ -4,9 +4,8 @@
   * [A test sub-page](https://github.com/riplaboratory/Kanaloa/wiki/A-test-sub-page)
 
 <details>
-  <summary>Click to expand!</summary>
-  
-  Heading
+  <summary>A test page</summary>
+
   * A numbered
   * list
     * With some
