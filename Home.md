@@ -13,5 +13,5 @@ This is the official wiki for Team Kanaloa where all our documentation lives.  O
 <details> 
  <summary>Tutorials</summary>
    * Blah
-<details>
+</details>
  
