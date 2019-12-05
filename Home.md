@@ -5,9 +5,9 @@ This is the official wiki for Team Kanaloa where all our documentation lives.  O
 
 <details>
   <summary>Subsystems</summary>
-    * Mechanical Design
-    * Hardware Interoperability
-    * Sensor Fusion
+  * Mechanical Design
+  * Hardware Interoperability
+  * Sensor Fusion
 </details>
 
 <details> 
