@@ -1,3 +1,6 @@
-This is a sidebar. 
+This is a sidebar, it could be used as a directory listing.  For example, here is a listing of the current directories:
 
-I think this could be used for linking content in pages. 
+* [Home](https://github.com/riplaboratory/Kanaloa/wiki)
+* [Networking(https://github.com/riplaboratory/Kanaloa/wiki/Networking)
+* [A test page](https://github.com/riplaboratory/Kanaloa/wiki/A-test-page)
+ * [A test sub-page](https://github.com/riplaboratory/Kanaloa/wiki/A-test-sub-page)
