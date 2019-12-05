@@ -6,7 +6,7 @@
 </details>
   <details><summary>Hardware Interoperability</summary><ul>
   <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/ArduinoPrimer">Adruino Primer</a></li>
-  <li><details><summary>Electrical Components</summary><ul>
+  <details><summary>Electrical Components</summary><ul>
     <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/MOSFET-Primer">MOSFET Primer</a></li>
     <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Relay-Primer">Relay Primer</a></li>
   </details></li>
