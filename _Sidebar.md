@@ -6,10 +6,10 @@
 </details>
 <details><summary>Hardware Interoperability</summary><ul>
   <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/ArduinoPrimer">Adruino Primer</a></li>
-  <li>Electrical Components<ul>
+  <li><details><summary>Electrical Components</summary><ul>
     <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/MOSFET-Primer">MOSFET Primer</a></li>
     <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Relay-Primer">Relay Primer</a></li>
-  </li>
+  </summary></li>
   <li>Sensors<ul>
     <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Adafruit-Ultimate-GPS-(Breakout-version)">Adafruit Ultimate GPS V3 (Breakout Version)</a></li>
     <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Redshift-Labs-RSX-UM7-Inertial-Measurement-Unit">Redshift Labs RSX-UM7 Inertial Measurement Unit</a></li>
