@@ -29,7 +29,7 @@ Based on your continuous current, and your conductor length, this chart will giv
 
 For the sake of standard sizing throughout this document, convert the conductor size from AWG to pure cross sectional area.  A chart describing AWG vs. cross sectional area is available from [Wikipedia](https://en.wikipedia.org/wiki/American_wire_gauge), and is shown below:
 
-![image](https://github.com/riplaboratory/Kanaloa/blob/master/PrimerDocuments/WireGageCalculations/Images/AwgSpecifications.PNG)
+![image](https://github.com/riplaboratory/Kanaloa/blob/master/WikiContent/20191204_awgSpecification.png)
 
 The number you need is the _cross sectional area_ of your conductor.  Knowing this number, you can move onto step 3.
 
