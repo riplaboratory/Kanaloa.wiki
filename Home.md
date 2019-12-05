@@ -1,1 +1,13 @@
-Welcome to the Kanaloa wiki! This is a test of the Wiki feature to see if this is a good tool to use for documentation purposes. 
+# Kanaloa Wiki
+This is the official wiki for Team Kanaloa where all our documentation lives.  Our main website can be found [here](http://rip.eng.hawaii.edu/research/unmanned-x-systems/). 
+
+## Table of Contents
+* Subsystems
+  * Mechanical Design
+  * Hardware Interoperability
+  * Sensor Fusion
+* Tutorials
+  * Blah
+ 
+
+ 
