@@ -1,0 +1,1 @@
+All documentation related to hardware interoperability belongs under this parent page.
