@@ -1,5 +1,10 @@
 [Homepage](https://github.com/riplaboratory/Kanaloa/wiki)
 
+<details><summary>Energy</summary>
+  <ul>
+    <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Battery-Type-Comparison">Battery Type Comparison</a></li>
+  </ul>
+</details>
 <details><summary>Hardware Interoperability</summary>
   <ul>
     <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/ArduinoPrimer">Adruino Primer</a></li>
