@@ -1,13 +1,6 @@
-* [Home](https://github.com/riplaboratory/Kanaloa/wiki)
-* [Networking](https://github.com/riplaboratory/Kanaloa/wiki/Networking)
-* [A test page](https://github.com/riplaboratory/Kanaloa/wiki/A-test-page)
-  * [A test sub-page](https://github.com/riplaboratory/Kanaloa/wiki/A-test-sub-page)
+[Homepage](https://github.com/riplaboratory/Kanaloa/wiki)
 
-<details>
-  <summary>A test page</summary>
-
-  * A numbered
-  * list
-    * With some
-    * Sub bullets
+<details><summary><a href="https://github.com/riplaboratory/Kanaloa/wiki/Hardware-Interoperability">Hardware Interoperability</a></summary>
+  <a href="https://github.com/riplaboratory/Kanaloa/wiki/ArduinoPrimer">Adruino Primer</a>
+  <a href="https://github.com/riplaboratory/Kanaloa/wiki/Networking">Networking</a>
 </details>
