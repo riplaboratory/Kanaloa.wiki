@@ -21,7 +21,7 @@ Other modifiers exist that we do not account for in this primer document, as the
 
 As increase in continuous current *and* conductor length will necessitate an increase in the wire gauge.  A chart detailing this information is available from [Canal Marketing](http://canalmarketing.info/copper-wire-load-chart-images#), and is shown below:
 
-![image](https://github.com/riplaboratory/Kanaloa/blob/master/PrimerDocuments/WireGageCalculations/Images/WireLengthVsAmperage.jpg)
+![image](https://github.com/riplaboratory/Kanaloa/blob/master/WikiContent/20191204_wireLengthVsAmperage.jpg)
 
 Based on your continuous current, and your conductor length, this chart will give you a conductor size in american wire gauge (AWG).  
 
