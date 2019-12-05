@@ -13,6 +13,7 @@
   <li>Sensors<ul>
     <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Adafruit-Ultimate-GPS-(Breakout-version)">Adafruit Ultimate GPS V3 (Breakout Version)</a></li>
     <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Redshift-Labs-RSX-UM7-Inertial-Measurement-Unit">Redshift Labs RSX-UM7 Inertial Measurement Unit</a></li>
+    <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Razor-10736-IMU">Razor 10736 IMU</a></li>
   </li>
   <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Networking">Networking</a></li></ul>
 </details>
