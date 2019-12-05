@@ -6,8 +6,8 @@ This is the official wiki for Team Kanaloa where all our documentation lives.  O
 <details>
   <summary>Categories</summary>
 
-  * Mechanical Design
-  * Hardware Interoperability
+  * [Mechanical Design](https://github.com/riplaboratory/Kanaloa/wiki/Mechanical-Design)
+  * [Hardware Interoperability](https://github.com/riplaboratory/Kanaloa/wiki/Hardware-Interoperability)
   * Software
 </details>
  
