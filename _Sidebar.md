@@ -3,6 +3,7 @@
 <details><summary>Energy</summary>
   <ul>
     <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Battery-Type-Comparison">Battery Type Comparison</a></li>
+    <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Wire-Gauge-Primer">Wire Gauge Primer</a></li>
   </ul>
 </details>
 <details><summary>Hardware Interoperability</summary>
