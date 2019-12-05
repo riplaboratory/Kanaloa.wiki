@@ -9,9 +9,4 @@ This is the official wiki for Team Kanaloa where all our documentation lives.  O
   * Hardware Interoperability
   * Sensor Fusion
 </details>
-
-<details> 
- <summary>Tutorials</summary>
-   * Blah
-</details>
  
