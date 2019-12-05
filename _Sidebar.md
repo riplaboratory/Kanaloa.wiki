@@ -10,5 +10,9 @@
     <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/MOSFET-Primer">MOSFET Primer</a></li>
     <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Relay-Primer">Relay Primer</a></li>
   </li>
+  <li>Sensors<ul>
+    <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Adafruit-Ultimate-GPS-(Breakout-version)">Adafruit Ultimate GPS V3 (Breakout Version)</a></li>
+    <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Redshift-Labs-RSX-UM7-Inertial-Measurement-Unit">Redshift Labs RSX-UM7 Inertial Measurement Unit</a></li>
+  </li>
   <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Networking">Networking</a></li></ul>
 </details>
