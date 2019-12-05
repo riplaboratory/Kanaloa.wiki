@@ -7,8 +7,8 @@
 <details><summary>Hardware Interoperability</summary><ul>
   <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/ArduinoPrimer">Adruino Primer</a></li>
   <li>Electrical Components<ul>
-    <li>Coffee</li>
-    <li>or tea</li></ul>
+    <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/MOSFET-Primer">MOSFET Primer</a></li>
+    <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Relay-Primer">Relay Primer</a></li>
   </li>
   <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Networking">Networking</a></li></ul>
 </details>
