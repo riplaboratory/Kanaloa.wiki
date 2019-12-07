@@ -20,7 +20,7 @@ If you need a refresher on how to install ROS packages, [see our tutorial here](
 
 The RSX-UM7 sensor internally employs a x-forward, y-right, z-down coordinate system.  This is the coordinate system printed on top of the sensor.  It looks something like this: 
 
-![UM7 coordinate system](https://github.com/riplaboratory/Kanaloa/blob/master/WikiContent/2019.12.04_redshiftLabsUm7Imu.jpg)
+![UM7 coordinate system](https://github.com/riplaboratory/Kanaloa/blob/master/WikiContent/20191204_redshiftLabsUm7Imu.jpg)
 
 Using the Redshift Serial Interface software, we have confirmed that this coordinate system is consistent for the accelerometer, rate gyroscope, and fused output.  
 
