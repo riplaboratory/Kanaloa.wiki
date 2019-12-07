@@ -31,5 +31,5 @@
   <li>Ubuntu</li>
 </ul></details>
 <details><summary>Misc</summary><ul>
-  <li>Directory and Filename Convention</li>
+  <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Directory-and-Filename-Convetion">Directory and Filename Convention</a></li>
 </ul></details>
