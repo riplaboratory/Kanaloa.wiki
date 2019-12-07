@@ -1,4 +1,4 @@
-[Homepage](https://github.com/riplaboratory/Kanaloa/wiki)
+[Wiki Homepage](https://github.com/riplaboratory/Kanaloa/wiki)
 
 <details><summary>Energy</summary><ul>
   <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Battery-Type-Comparison">Battery Type Comparison</a></li>
