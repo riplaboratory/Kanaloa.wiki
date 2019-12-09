@@ -1,8 +1,10 @@
 All documentation related to hardware interoperability belongs under this parent page.
 
 <details>
-  <summary><h3>References</h3></summary>
+  <summary>References</summary>
 
+  Hardware
+  ---
   * [Arduino Primer](https://github.com/riplaboratory/Kanaloa/wiki/ArduinoPrimer)
   * [MOSFET Primer](https://github.com/riplaboratory/Kanaloa/wiki/MOSFET-Primer)
   * [Relay Primer](https://github.com/riplaboratory/Kanaloa/wiki/Relay-Primer)
