@@ -3,6 +3,7 @@ All documentation related to hardware interoperability belongs under this parent
 <details>
   <summary>References</summary>
 
+  ***
   Hardware
   ***
   * [Arduino Primer](https://github.com/riplaboratory/Kanaloa/wiki/ArduinoPrimer)
