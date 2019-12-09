@@ -4,7 +4,7 @@ All documentation related to hardware interoperability belongs under this parent
   <summary>References</summary>
 
   ***
-  <centered>Hardware</centered
+  <centered>Hardware</centered>
   ***
   * [Arduino Primer](https://github.com/riplaboratory/Kanaloa/wiki/ArduinoPrimer)
   * [MOSFET Primer](https://github.com/riplaboratory/Kanaloa/wiki/MOSFET-Primer)
