@@ -12,13 +12,13 @@ Go to https://www.blender.org/download/ to get the download for your OS, follow 
 
 ## Getting Started
 When you first start blender you should see a screen like this if your are in a version earlier than 2.8
-![~image of old blender startup~](images/blender_on_start_old.png)
+![~image of old blender startup~](https://github.com/riplaboratory/Kanaloa/blob/master/WikiContent/20191213_blenderOnStartOld.png)
 
 Blender 2.8 should look something like the image below, although it may slightly differ since at the time of writing Blender 2.8 is still in Beta
 
-![~image of new blender startup~](images/blender_on_start_new.png)
+![~image of new blender startup~](https://github.com/riplaboratory/Kanaloa/blob/master/WikiContent/20191213_blenderOnStartNew.png)
 
-![~image of new blender startup annotated ~](images/blender_new_annotated.png)
+![~image of new blender startup annotated ~](https://github.com/riplaboratory/Kanaloa/blob/master/WikiContent/20191213_blenderNewAnnotated.png)
 
 ## Key Bindings and Shortcuts
 | Binding           | Description                                   |
@@ -46,10 +46,10 @@ Blender 2.8 should look something like the image below, although it may slightly
 ## Creating an Object
 To create a new objects, simply go over to the upper left portion of the screen to the add toolbar. From there you can select between what type of geometry or object to add. The added object will be placed wherever the target cursor is (red and white circle). Once the object is added, a small properties bar will appear in the lower left corner to edit the properties of the object.  
 
-![~~](images/add_item_property_bar.png)
+![~~](https://github.com/riplaboratory/Kanaloa/blob/master/WikiContent/20191213_blenderAddItemPropertyBar.png)
 
 ## Associating a Material to Object
 
-![~~](images/add_material_display.png)
+![~~](https://github.com/riplaboratory/Kanaloa/blob/master/WikiContent/20191213_blenderAddMaterialDisplay.png)
 
-![~~](images/add_material.png)
+![~~](https://github.com/riplaboratory/Kanaloa/blob/master/WikiContent/20191213_blenderAddMaterial.png)
