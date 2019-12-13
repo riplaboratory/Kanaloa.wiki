@@ -18,8 +18,7 @@
   <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Networking">Networking</a></li>
 </ul></details>
 <details><summary>Software Interoperability</summary><ul>
-<li><a href="https://github.com/riplaboratory/Kanaloa/wiki/ArduinoPrimer">Adruino Primer</a></li>
-  <li>Blender</li>
+  <li><a href="https://github.com/riplaboratory/Kanaloa/wiki/Blender">Blender</a></li>
   <li>Electron</li>
   <li>Git Kraken</li>
   <li>Matlab</li>
