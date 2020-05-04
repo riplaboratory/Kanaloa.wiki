@@ -25,7 +25,7 @@ OpenCV, a real-time computer-vision library that is applicable with Python.
 * Change directory into the folder you have created for scanthecode.py
 <img src="https://cdn.discordapp.com/attachments/482085808308879361/706801017810976788/Screenshot_from_2020-05-03_23-33-45.png" width="500" height="300"/>
 
-* Run the code in the command line with > python2 scanthecode.py
+* Run the code in the command line ```python2 scanthecode.py```
 <img src="https://cdn.discordapp.com/attachments/482085808308879361/706801244722692096/unknown.png" width="500" height="300"/>
 
 * The colors should be displayed in a pop up window 
