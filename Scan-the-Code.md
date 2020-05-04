@@ -20,7 +20,7 @@ OpenCV, a real-time computer-vision library that is applicable with Python.
 
 ## How to execute the program
 * After downloading the prerequisites, you should be operating on Ubuntu.
-* Download scanthecode.py and the sample images into one folder.
+* Download [scanthecode.py](https://github.com/lekanh/kanaloa/blob/master/scanthecode/scanthecode.py) and the [sample images](https://github.com/lekanh/kanaloa/tree/master/scanthecode) into one folder.
 * Open the terminal using Ctrl Alt T
 * Change directory into the folder you have created for scanthecode.py
 <img src="https://cdn.discordapp.com/attachments/482085808308879361/706801017810976788/Screenshot_from_2020-05-03_23-33-45.png" width="500" height="300"/>
