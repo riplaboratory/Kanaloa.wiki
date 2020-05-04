@@ -64,7 +64,7 @@ color_codes = {"red": (0, 0, 255), "blue": (255,0,0), "green": (0, 255, 0), "yel
 ```
 sets a global variable that holds the finalized color to be printed
 
-### def main function
+### def main(argv) function
 
 ```colors = list(range(1, 4))```
 empty array named colors to hold scanned colors
@@ -98,6 +98,8 @@ prints the **BGR** values of the color identified
 displays the color sequence by calling plot function
 
 ### def plot(scanned) function
+
+- scanned is an array, (should) consist of name of colors
 
 ```report = cv2.imread('report.png')``` using the report.png template
 
@@ -134,6 +136,9 @@ using cv2 to put the name of the color in the box above the colors
 using cv2 to create a pop up window for the report
 
 ### def scan_color(image, x1, x2, y1, y2) function
+
+- image is the image frame of the buoy
+- x1, x2, y1, y2 are the coordinates for the light box on the buoy; x is width y is height
 
 ```
     img = cv2.imread(image)
