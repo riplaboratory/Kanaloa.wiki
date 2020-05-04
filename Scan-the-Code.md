@@ -2,7 +2,7 @@
 ## Table of Contents
 - [What is the task?](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#what-is-the-task)
 - [Prerequisites](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#prerequisitesinstallation)
-- [How to execute the program](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#how-to-run-the-code)
+- [How to execute the program](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#how-to-execute-the-program)
 - [Explanation of the code](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#explanation-of-the-code)
 - [What still needs to be done](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#what-still-needs-to-be-done)
 
