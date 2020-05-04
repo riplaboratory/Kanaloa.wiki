@@ -1,10 +1,10 @@
 # Scan The Code 
 ## Table of Contents
-- What is the task?
-- Prerequisites
-- How to execute the program
-- Explanation of the code
-- What still needs to be done
+- [What is the task?](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#what-is-the-task)
+- [Prerequisites](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#prerequisitesinstallation)
+- [How to execute the program](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#how-to-run-the-code)
+- [Explanation of the code](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#explanation-of-the-code)
+- [What still needs to be done](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#what-still-needs-to-be-done)
 
 ## What is the task?
 Based on the 2018 RobotX tasks, we project that our task is to identify a sequence of colors in
@@ -18,7 +18,7 @@ OpenCV, a real-time computer-vision library that is applicable with Python.
 - [Python 2.7](https://www.python.org/downloads/release/python-2717/)
 - OpenCV via command line ``` sudo apt-get install python-opencv ```
 
-## How to run the code
+## How to execute the program
 * After downloading the prerequisites, you should be operating on Ubuntu.
 * Download scanthecode.py and the sample images into one folder.
 * Open the terminal using Ctrl Alt T
