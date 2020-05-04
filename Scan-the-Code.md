@@ -1,4 +1,5 @@
 # Scan The Code 
+Note: Current program is modified from [codes](https://github.com/riplaboratory/Kanaloa/blob/master/Projects/DeepLearning/ScanTheCode/scan_the_code.py) made by Raymond
 ## Table of Contents
 - [What is the task?](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#what-is-the-task)
 - [Prerequisites](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#prerequisitesinstallation)
