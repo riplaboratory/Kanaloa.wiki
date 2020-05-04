@@ -23,13 +23,13 @@ OpenCV, a real-time computer-vision library that is applicable with Python.
 * Download [scanthecode.py](https://github.com/lekanh/kanaloa/blob/master/scanthecode/scanthecode.py) and the [sample images](https://github.com/lekanh/kanaloa/tree/master/scanthecode) into one folder.
 * Open the terminal using Ctrl Alt T
 * Change directory into the folder you have created for scanthecode.py
-<img src="https://cdn.discordapp.com/attachments/482085808308879361/706801017810976788/Screenshot_from_2020-05-03_23-33-45.png" width="500" height="300"/>
+<img src="https://github.com/lekanh/kanaloa/blob/master/scanthecode/list.png?raw=true" width="500" height="300"/>
 
 * Run the code in the command line ```python2 scanthecode.py```
-<img src="https://cdn.discordapp.com/attachments/482085808308879361/706801244722692096/unknown.png" width="500" height="300"/>
+<img src="https://github.com/lekanh/kanaloa/blob/master/scanthecode/output.png?raw=true" width="500" height="300"/>
 
 * The colors should be displayed in a pop up window 
-<img src="https://cdn.discordapp.com/attachments/482085808308879361/706801427204276244/unknown.png" width="500" height="300"/>
+<img src="https://github.com/lekanh/kanaloa/blob/master/scanthecode/colors.png?raw=true" width="500" height="300"/>
 
 ## Explanation of the code
 ```import cv2```
