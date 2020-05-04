@@ -1,1 +1,0 @@
-RobotX Rviz
