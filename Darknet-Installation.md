@@ -4,12 +4,12 @@ This procedure is for installing Darknet for the purpose of training a neural ne
 ## Prequisites
 - Ubuntu 18.06
 - Anaconda (we used version 2019.10 build py37_0)
-- OpenCV installed and configured (instructions here)
+- Install and configure OpenCV (instructions here)
+- Download necessary yolo_tl files
 
 ***
-## 1. Download the necessary files here
 
-## 2. Create a CUDA environment
+## 1. Create a CUDA environment
 Open a terminal window and navigate to the following directory:
 
 `Cd /Desktop/yolo_tl/assets/Ubuntu_18_Environments`
@@ -20,7 +20,7 @@ Run the following command to create the environment:
 
 **It is normal for it to take a few minutes to create the environment.**
 
-## 3. Install CUDA toolkit version 9.1 (You can skip to step 4 if it is already installed).
+## 2. Install CUDA toolkit version 9.1 (You can skip to step 4 if it is already installed).
 Run each of the following commands one at a time in the same terminal window.
 
 `sudo rm /etc/apt/sources.list.d/cuda*`
@@ -41,7 +41,7 @@ http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64 /" > /
 `sudo bash -c 'echo "deb http://developer.download.nvidia.com/compute/machine-learning/repos/ubuntu1804/x86_64 /" > /etc/apt/sources.list.d/cuda_learn.list'`
 
 
-## 4. Update CUDA
+## 3. Update CUDA
 Run the following commands, one at a time
 
 `sudo apt update`
@@ -54,7 +54,7 @@ Run the following commands, one at a time
 
 After running all the commands, **reboot your computer.**
 
-## 5. Clone the Darknet GitHub
+## 4. Clone the Darknet GitHub
 Open terminal and navigate to your chosen location for Darknet. We used the Documents folder.
 
 `cd ~/Documents`
@@ -63,7 +63,7 @@ Clone the GitHub by running the following command in terminal:
 
 `git clone https://github.com/AlexeyAB/darknet`
 
-## 6. Open a terminal window and navigate to the Darknet folder:
+## 5. Open a terminal window and navigate to the Darknet folder:
 
 `cd Documents/darknet`
 
@@ -80,7 +80,7 @@ LD_LIBRARY_PATH=/usr/local/cuda-10.1/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}
 
 You can then save and exit the text editor.
 
-## 7. In the file explorer, navigate to darknet > Makefile. Open the Makefile in your choice of text editor and change the flags to the following:
+## 6. In the file explorer, navigate to darknet > Makefile. Open the Makefile in your choice of text editor and change the flags to the following:
 
 `GPU=0`
 
@@ -88,11 +88,11 @@ You can then save and exit the text editor.
 
 `OPENCV=1`
 
-## 8. Activate a yolo environment
+## 7. Activate a yolo environment
 
 `conda activate yolo`
 
-## 9. Create a symbolic link to view the recently updated CUDA
+## 8. Create a symbolic link to view the recently updated CUDA
 
 `sudo ln -s /usr/local/cuda-10.1 /usr/local/cuda`
 
@@ -115,7 +115,7 @@ Run the following commands one at a time, and selecting yes/agree whenever promp
 
 `sudo sh cuda<copy and paste cuda line>`
 
-## 10. Compile the Darknet framework
+## 9. Compile the Darknet framework
 Run the following in terminal:
 
 `cd Documents/darknet`
