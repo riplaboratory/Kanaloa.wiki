@@ -4,7 +4,7 @@ This procedure is for installing Darknet for the purpose of training a neural ne
 ## Prequisites
 - Ubuntu 18.06
 - Anaconda (we used version 2019.10 build py37_0)
-- Install and configure OpenCV (instructions here)
+- Install and configure OpenCV (instructions [here](https://github.com/riplaboratory/Kanaloa/wiki/OpenCV-Installation))
 - Download yolo_tl.zip folder available [here](https://drive.google.com/drive/u/1/folders/1pTiBG-NIhsvLROF6HfmwE_j6e-gaWkvC) (note that you need access to the Kanaloa Google Drive).
 
 ***
