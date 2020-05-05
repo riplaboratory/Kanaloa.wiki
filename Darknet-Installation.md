@@ -1,7 +1,7 @@
 # Installation and Configuration of Darknet
 This procedure is for installing Darknet for the purpose of training a neural network in YOLO. Instruction is also provided for running a sample dataset through a training iteration.
 
-## Prequisites
+## Prerequisites
 - Ubuntu 18.06
 - Anaconda (we used version 2019.10 build py37_0)
 - Install and configure OpenCV (instructions [here](https://github.com/riplaboratory/Kanaloa/wiki/OpenCV-Installation))
