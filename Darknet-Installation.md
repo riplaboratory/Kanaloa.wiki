@@ -78,7 +78,7 @@ At the bottom of the file, paste the following (the updated version at the time 
    		Export 
 LD_LIBRARY_PATH=/usr/local/cuda-10.1/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}fi`
 
-You can then save and exit the text editor.
+You can then save and exit the text editor, and **reboot your computer.**
 
 ## 6. In the file explorer, navigate to darknet > Makefile. Open the Makefile in your choice of text editor and change the flags to the following:
 
@@ -108,12 +108,11 @@ Run the following commands one at a time, and selecting yes/agree whenever promp
 
 `sudo apt upgrade`
 
-**Do not just copy and paste this part, literally hit tab to autocomplete:**
+**You can hit tab to autocomplete the cuda version:**
 
-`sudo chmod +x cuda_<hit tab to autocomplete>`
+`sudo chmod +x cuda_10.1.105_418.39_linux.run`
 
-
-`sudo sh cuda<copy and paste cuda line>`
+`sudo sh cuda_10.1.105_418.39_linux.run`
 
 ## 9. Compile the Darknet framework
 Run the following in terminal:
