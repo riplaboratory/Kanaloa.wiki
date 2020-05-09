@@ -8,7 +8,7 @@ Note: Current program is modified from [codes](https://github.com/riplaboratory/
 - [What still needs to be done](https://github.com/riplaboratory/Kanaloa/wiki/Scan-the-Code#what-still-needs-to-be-done)
 
 ## What is the task?
-Based on the 2018 RobotX tasks, we project that our task is to identify a sequence of colors in
+As preparation for the RobotX 2020 Challenge, the task, Scan the Code, is to identify a sequence of colors in
 real time and successfully record and report the color sequence to the template and project it
 onto the WAMV console for inspection. We will be completing this task by subscribing to the
 Neural Net for the coordinates of the light box of the buoy and we will detect the colors using
@@ -21,16 +21,16 @@ OpenCV, a real-time computer-vision library that is applicable with Python.
 
 ## How to execute the program
 * After downloading the prerequisites, you should be operating on Ubuntu.
-* Download [scanthecode.py](https://github.com/lekanh/kanaloa/blob/master/scanthecode/scanthecode.py) and the [sample images](https://github.com/lekanh/kanaloa/tree/master/scanthecode) into one folder.
+* Download [scanthecode.py](https://github.com/lekanh/kanaloa/blob/master/scanthecode/scanthecode.py) and the [sample images](https://github.com/lekanh/kanaloa/tree/master/scanthecode/images) into one folder.
 * Open the terminal using Ctrl Alt T
 * Change directory into the folder you have created for scanthecode.py
-<img src="https://github.com/lekanh/kanaloa/blob/master/scanthecode/list.png?raw=true" width="500" height="300"/>
+<img src="https://github.com/lekanh/kanaloa/blob/master/wikipage/list.png?raw=true" width="500" height="300"/>
 
 * Run the code in the command line ```python2 scanthecode.py```
-<img src="https://github.com/lekanh/kanaloa/blob/master/scanthecode/output.png?raw=true" width="500" height="300"/>
+<img src="https://github.com/lekanh/kanaloa/blob/master/wikipage/output2.png?raw=true" width="500" height="300"/>
 
 * The colors should be displayed in a pop up window 
-<img src="https://github.com/lekanh/kanaloa/blob/master/scanthecode/colors.png?raw=true" width="500" height="300"/>
+<img src="https://github.com/lekanh/kanaloa/blob/master/wikipage/colors2.png?raw=true" width="500" height="300"/>
 
 ## Explanation of the code
 ```import cv2```
