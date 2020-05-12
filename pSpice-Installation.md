@@ -44,6 +44,8 @@ Please note that the email will NOT be showing the name of EMA Design Automation
 
 ------------------------------------------------------------------------------------------------------------------
 
+Installing the Software
+
 Step 1: After receiving your OrCAD Student License. The Email should look similar as the picture to the left. Click on http://support.cadence.com
 
 Step 2: Since this will be your first time for Cadence you will need to Register for log-in credentials.
