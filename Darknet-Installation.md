@@ -9,7 +9,7 @@ This procedure is for installing Darknet for the purpose of training a neural ne
 
 ***
 
-## 1. Create a CUDA environment
+## 1. Create a Conda environment
 Open a terminal window and navigate to the following directory:
 
 `Cd /Desktop/yolo_tl/assets/Ubuntu_18_Environments`
