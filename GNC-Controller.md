@@ -42,7 +42,7 @@
 
     rosrun thrust_control newthrust.py
 
-The urdf file for the WAM-V, along with the vrx_localization.launch and the vrx_localization.yaml (which is found in the params folder of the robot localization directory) can be found <a href="https://github.com/riplaboratory/Kanaloa/tree/master/SurfaceVehicles/WAMV/GNCControllerRequiredFiles">Here</a>!
+The urdf file for the WAM-V, along with the vrx_localization.launch and the vrx_localization.yaml (which is found in the params folder of the robot localization directory) can be found <a href="https://github.com/riplaboratory/Kanaloa/tree/master/SurfaceVehicles/WAMV/GNCControllerRequiredFiles">Here</a>! These files are important to have configured because the urdf file is the setup of the WAM-V being used in the virtual environment, and the vrx_localization files basically set up the transform you will need to convert the filtered map odometry to body frame.
 <h2>Conclusion</h2>
 <p>The controller is properly implemented into the WAM-V’s system architecture (ROS and Python), and the controller also effectively controls twist. Currently testing has only been done with the WAM-V moving forward which corresponds to the linear y component of the twist message. The current thruster configuration does not allow the WAM-V to move side to side freely (linear x component of the twist message), the readings from the linear x component that are being generated are due to wind and current pushing the WAM-V in that direction.</p>
 
